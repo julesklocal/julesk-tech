@@ -7,7 +7,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
 // later behind the same createForage/runForage contract.
 
 function stepDelay() {
-  return Number(process.env.WARREN_STEP_DELAY_MS ?? 350);
+  return Number(process.env.REMKAL_STEP_DELAY_MS ?? 350);
 }
 
 function addEvent(db, forageId, kind, message) {

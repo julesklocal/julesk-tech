@@ -11,7 +11,7 @@ import { getForage, getForageEvents, tracks } from '../src/forages.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 
-process.env.WARREN_STEP_DELAY_MS = '0';
+process.env.REMKAL_STEP_DELAY_MS = '0';
 
 test('parseYaml handles the agent-def subset', () => {
   const def = parseYaml(`name: a\ntrigger:\n  type: cron\n  cron: "0 9 * * 1-5"\ninstincts:\n  - one\n  - two`);

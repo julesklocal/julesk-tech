@@ -4,5 +4,5 @@ data/
 *.sqlite-journal
 .env
 
-# Warren runtime data
-warren/data/
+# RemKal runtime data
+remkal/data/

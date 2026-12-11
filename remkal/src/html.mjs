@@ -62,13 +62,13 @@ export function layout({ title, body, autorefresh = false }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${escapeHtml(title)} · Warren</title>
+<title>${escapeHtml(title)} · RemKal</title>
 ${autorefresh ? '<meta http-equiv="refresh" content="2">' : ''}
 <style>${STYLE}</style>
 </head>
 <body>
 <header>
-  <a class="brand" href="/">🐇 Warren</a>
+  <a class="brand" href="/">RemKal</a>
   <nav>
     <a href="/">Den</a>
     <a href="/agents">Agents</a>

@@ -18,9 +18,9 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const HOST = process.env.HOST || '0.0.0.0';
 const PORT = Number(process.env.PORT || 4000);
-const DATABASE_PATH = process.env.DATABASE_PATH || join(__dirname, 'data/warren.sqlite');
-const DEFINITIONS_DIR = process.env.WARREN_DEFINITIONS_DIR || join(__dirname, 'agents/definitions');
-const PROMPTS_DIR = process.env.WARREN_PROMPTS_DIR || join(__dirname, 'agents/prompts');
+const DATABASE_PATH = process.env.DATABASE_PATH || join(__dirname, 'data/remkal.sqlite');
+const DEFINITIONS_DIR = process.env.REMKAL_DEFINITIONS_DIR || join(__dirname, 'agents/definitions');
+const PROMPTS_DIR = process.env.REMKAL_PROMPTS_DIR || join(__dirname, 'agents/prompts');
 
 const db = openDatabase(DATABASE_PATH);
 syncAgents(db, loadDefinitions(DEFINITIONS_DIR, PROMPTS_DIR));
@@ -85,5 +85,5 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Warren listening on http://${HOST}:${PORT}`);
+  console.log(`RemKal listening on http://${HOST}:${PORT}`);
 });

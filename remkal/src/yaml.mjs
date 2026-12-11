@@ -1,6 +1,6 @@
 // Minimal YAML subset loader for agent definitions. Supports 2-space-indented
 // mappings, sequences of scalars, quoted/bare scalars, booleans, null, and
-// numbers. Not a general YAML parser — just enough for Warren agent defs.
+// numbers. Not a general YAML parser — just enough for RemKal agent defs.
 // Definitions may also be written as JSON; loadDefinition picks by extension.
 
 function stripComment(line) {

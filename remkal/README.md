@@ -1,4 +1,4 @@
-# Warren
+# RemKal
 
 A local-first AI agent orchestrator — the animal-themed cousin of a space-themed
 platform like Orbit. Define agents as files, trigger them, and watch each run
@@ -12,7 +12,7 @@ the next phases.
 
 ## Vocabulary
 
-| Warren term | Means |
+| RemKal term | Means |
 | --- | --- |
 | **Den** | the dashboard / inbox (`/`) |
 | **Agent** | a defined worker: a YAML/JSON definition + a prompt |
@@ -26,7 +26,7 @@ the next phases.
 Requires Node.js 22+ (for built-in `node:sqlite`).
 
 ```sh
-cd warren
+cd remkal
 node server.mjs
 ```
 
@@ -39,10 +39,10 @@ and forage pages auto-refresh while a run is in flight.
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `HOST` / `PORT` | `0.0.0.0` / `4000` | Listen address |
-| `DATABASE_PATH` | `warren/data/warren.sqlite` | SQLite file |
-| `WARREN_DEFINITIONS_DIR` | `warren/agents/definitions` | Agent definition files |
-| `WARREN_PROMPTS_DIR` | `warren/agents/prompts` | Agent prompt files |
-| `WARREN_STEP_DELAY_MS` | `350` | Simulated delay between forage steps |
+| `DATABASE_PATH` | `remkal/data/remkal.sqlite` | SQLite file |
+| `REMKAL_DEFINITIONS_DIR` | `remkal/agents/definitions` | Agent definition files |
+| `REMKAL_PROMPTS_DIR` | `remkal/agents/prompts` | Agent prompt files |
+| `REMKAL_STEP_DELAY_MS` | `350` | Simulated delay between forage steps |
 
 ## Define an agent
 
@@ -68,7 +68,7 @@ database on startup.
 ## Tests
 
 ```sh
-cd warren
+cd remkal
 node --test
 ```
 
