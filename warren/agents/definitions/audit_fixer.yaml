@@ -1,0 +1,13 @@
+name: audit_fixer
+display_name: Audit Fixer
+description: Fixes dependency-security (SCA) findings that block the pipeline
+trigger:
+  type: cron
+  cron: "0 9 * * 1-5"
+instincts:
+  - reasoning_step
+  - gitlab_clone
+  - gitlab_branch_setup
+  - gitlab_create_mr
+  - measure_ci_feedback
+runtime: local

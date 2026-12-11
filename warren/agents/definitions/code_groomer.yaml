@@ -1,0 +1,10 @@
+name: code_groomer
+display_name: Code Groomer
+description: Reviews open merge requests and posts grooming notes
+trigger:
+  type: manual
+instincts:
+  - reasoning_step
+  - gitlab_open_mrs
+  - gitlab_post_findings
+runtime: local

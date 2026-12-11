@@ -3,3 +3,6 @@ data/
 *.sqlite
 *.sqlite-journal
 .env
+
+# Warren runtime data
+warren/data/
